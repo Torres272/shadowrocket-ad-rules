@@ -74,3 +74,10 @@ DOMAIN,xs.gdt.qq.com,REJECT
 # Source: https://github.com/Thelongdarkorg/loon-plugins/blob/main/qqmusic_splash_ad_block.plugin
 DOMAIN,adcdn6.tencentmusic.com,REJECT
 DOMAIN,tmeadquic.y.qq.com,REJECT
+
+# Youku: exact ad hosts; playback and shared CDN hosts are unchanged.
+# References: github.com/wxs0625/loon-plugins and github.com/AdguardTeam/AdguardFilters.
+DOMAIN,yk-ssp.ad.youku.com,REJECT
+DOMAIN,adx-core.youku.com,REJECT
+DOMAIN,adx-open-service.youku.com,REJECT
+DOMAIN,cad.youku.com,REJECT
