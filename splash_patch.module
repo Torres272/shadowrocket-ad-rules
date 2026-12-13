@@ -21,6 +21,10 @@ URL-REGEX,^http://ugcyz\.gtimg\.com/gzc_1000173_[^/?#]+\.mp4(?:[?#]|$),REJECT
 URL-REGEX,^http://ugccsy\.qq\.com/gzc_1000173_[^/?#]+\.mp4(?:[?#]|$),REJECT
 URL-REGEX,^http://ltscsy\.qq\.com/[^/?#]+/svp_1050/[^/?#]+/[^/?#]+_gzc_1000173_[^/?#]+\.ts(?:[?#]|$),REJECT
 
+# Tencent Video: plaintext direct-IP splash segments only; never block the shared omts host.
+# Source: https://github.com/May-3/adblock-rules#更新记录新旧
+URL-REGEX,^http://[0-9]+(?:\.[0-9]+){3}/omts\.tc\.qq\.com/(?:[^/?#]+/)+svp_1050/(?:[^/?#]+/)*(?:[A-Za-z0-9._-]+_)?gzc_1000173_[A-Za-z0-9._-]+\.ts(?:[?#]|$),REJECT
+
 # Additional source-backed ad domains; not yet tested on this device.
 # Source: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/AWAvenue-Ads-Rule.txt
 
